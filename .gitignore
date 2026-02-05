@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Jupyter (もし使うなら)
+.ipynb_checkpoints/
+
+# Outputs / generated artifacts
+output/
+output_v4/
+output_v*/
