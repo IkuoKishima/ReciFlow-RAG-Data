@@ -1,3 +1,4 @@
+# gitによる運用テスト、Ubuntu開発開始
 from __future__ import annotations
 
 import argparse
